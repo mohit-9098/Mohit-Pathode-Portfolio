@@ -75,9 +75,9 @@ section{padding:110px 0}
 .bd>div{overflow:hidden}.bd ul{margin:0 0 20px;padding-left:22px;max-width:40em;color:#C9CDE3}.bd li{margin-bottom:8px}
 .tags{padding-bottom:34px}.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:5px 14px;font-size:14px;margin:0 8px 8px 0;background:var(--bg2)}
 .lk{padding-bottom:22px}.lk a{display:inline-block;border:1.5px solid var(--pk);color:var(--pk);border-radius:99px;padding:9px 20px;font-weight:600;font-size:15px;transition:background .25s,color .25s}.lk a:hover{background:var(--pk);color:#0B0D17}
-.pv{position:fixed;left:0;top:0;z-index:40;width:280px;height:190px;margin:-95px 0 0 -140px;border-radius:18px;pointer-events:none;overflow:hidden;opacity:0;scale:.6;rotate:-6deg;transition:opacity .3s,scale .4s cubic-bezier(.2,.8,.2,1),rotate .4s,background .4s;padding:16px}
+.pv{position:fixed;left:0;top:0;z-index:40;width:120px;height:80px;margin:16px 0 0 16px;border-radius:12px;pointer-events:none;overflow:hidden;opacity:0;scale:.6;rotate:-6deg;transition:opacity .3s,scale .4s cubic-bezier(.2,.8,.2,1),rotate .4s,background .4s;padding:9px}
 .pv.on{opacity:1;scale:1;rotate:3deg}
-.pv .bar{height:10px;border-radius:6px;background:#ffffff55;margin-bottom:9px}.pv .bx{height:78px;border-radius:12px;background:#0B0D1733;margin-top:14px;display:flex;align-items:flex-end;gap:7px;padding:10px}
+.pv .bar{height:5px;border-radius:4px;background:#ffffff55;margin-bottom:5px}.pv .bx{height:34px;border-radius:8px;background:#0B0D1733;margin-top:7px;display:flex;align-items:flex-end;gap:4px;padding:5px}
 .pv .bx i{flex:1;border-radius:4px 4px 0 0;background:#ffffffcc}
 @media(hover:none){.pv{display:none}}
 /* experience */
@@ -96,14 +96,14 @@ section{padding:110px 0}
 footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mute);font-size:15px}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 /* cursor */
 .cb,.ct1{position:fixed;left:0;top:0;pointer-events:none;border-radius:50%;opacity:0}
-.cb{z-index:90;width:22px;height:22px;margin:-11px 0 0 -11px;background:#fff;mix-blend-mode:difference;display:grid;place-items:center;transition:width .35s cubic-bezier(.2,.8,.2,1),height .35s cubic-bezier(.2,.8,.2,1),margin .35s cubic-bezier(.2,.8,.2,1),background .3s,opacity .3s;font:700 14px var(--d);color:#0B0D17}
-.cb.h{width:72px;height:72px;margin:-36px 0 0 -36px}
-.cb.v{width:112px;height:112px;margin:-56px 0 0 -56px;background:var(--pk);mix-blend-mode:normal}
-.cb.d{width:14px;height:14px;margin:-7px 0 0 -7px}
+.cb{z-index:90;width:14px;height:14px;margin:-7px 0 0 -7px;background:#fff;mix-blend-mode:difference;display:grid;place-items:center;transition:width .35s cubic-bezier(.2,.8,.2,1),height .35s cubic-bezier(.2,.8,.2,1),margin .35s cubic-bezier(.2,.8,.2,1),background .3s,opacity .3s;font:700 11px var(--d);color:#0B0D17}
+.cb.h{width:38px;height:38px;margin:-19px 0 0 -19px}
+.cb.v{width:60px;height:60px;margin:-30px 0 0 -30px;background:var(--pk);mix-blend-mode:normal}
+.cb.d{width:8px;height:8px;margin:-4px 0 0 -4px}
 .ct1{z-index:89;background:var(--pk);transition:opacity .3s}
 html.fc .cb{opacity:1}html.fc .ct1{opacity:.55}html.fc,html.fc *{cursor:none!important}
-.rp{position:fixed;z-index:88;width:10px;height:10px;margin:-5px 0 0 -5px;border:2px solid var(--pk);border-radius:50%;pointer-events:none;animation:rp .7s ease-out forwards}
-@keyframes rp{to{transform:scale(9);opacity:0}}
+.rp{position:fixed;z-index:88;width:8px;height:8px;margin:-4px 0 0 -4px;border:1.5px solid var(--pk);border-radius:50%;pointer-events:none;animation:rp .7s ease-out forwards}
+@keyframes rp{to{transform:scale(5);opacity:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.c{transform:none!important}.hd h2{transform:none!important}}
 </style>
 </head>
@@ -120,7 +120,9 @@ var ROLES=["Front-End Developer","React.js Builder","WordPress Developer","MERN 
 var PJ=[
 {n:"Forma Athletic",k:"Gym website with booking and tools",c:"#FFC857,#FF5D9E",u:"https://formaathleticstrengthconditioningre.vercel.app/",t:["JavaScript","Responsive UI","Booking flows","Vercel"],
  p:["A full website for a strength and conditioning gym, with a weekly class timetable you can filter by discipline and reserve from.","A Training Lab with a 1RM calculator, daily calorie and macro targets, a BMI check, and a session logger with a rest timer.","Membership tiers with monthly or annual pricing, a one-day trial pass, coach assessment booking and a member sign-in."]},
-{n:"Alumni Networking Portal",k:"Full-stack platform",c:"#FF5D9E,#FF9A5D",t:["React.js","MySQL","REST API","RBAC"],
+{n:"Avikansa Divine",k:"WordPress business website",c:"#B66CFF,#FF5D9E",u:"https://avikansadivine.com/",t:["WordPress","Elementor","Responsive design","Multi-page site"],
+ p:["A live WordPress site for an astrology, numerology and Vastu consultancy, with a page for each service, a team section, blog, FAQs and contact page.","Built with Elementor, with a clear navigation menu, a courses page and a digital ebook page, plus links out to the shop.","Calls to action across the site lead visitors to book a one-on-one consultation."]},
+{n:"Alumni Networking Portal",k:"Full-stack platform",u:"https://final-alumni-vi7i.vercel.app/",c:"#FF5D9E,#FF9A5D",t:["React.js","MySQL","REST API","RBAC"],
  p:["Connects students and alumni for mentorship and direct communication.","Role-based access control (RBAC) so each type of user only sees what they should.","Secure authentication backed by a MySQL database, served through a REST API."]},
 {n:"Classroom Voting System",k:"Real-time polling app",c:"#6C8CFF,#9B6CFF",t:["React.js","Tailwind CSS","Live voting"],
  p:["Teachers create polls and students vote live, each with their own login flow.","Reusable React components keep the teacher and student screens consistent.","Mobile-first layout built with Tailwind CSS, so it works on a phone in class."]},
@@ -172,7 +174,7 @@ function Projects(){
     h("strong",null,x.n),h("small",null,x.k),h("i",null,"+")),
    h("div",{className:"bd"},h("div",null,h("ul",null,x.p.map(function(t){return h("li",{key:t},t)})),x.u?h("div",{className:"lk"},h("a",{href:x.u,target:"_blank",rel:"noopener",tabIndex:op===j?0:-1},"View live site ↗")):null,h("div",{className:"tags"},x.t.map(function(t){return h("span",{className:"tag",key:t},t)})))))}),
   h("div",{ref:pv,style:{position:"fixed",left:0,top:0,pointerEvents:"none",zIndex:40}},
-   h("div",{className:"pv"+(hi>-1?" on":""),style:{background:"linear-gradient(135deg,"+c[0]+","+c[1]+")",margin:"-95px 0 0 -140px",position:"absolute"}},
+   h("div",{className:"pv"+(hi>-1?" on":""),style:{background:"linear-gradient(135deg,"+c[0]+","+c[1]+")",margin:"16px 0 0 16px",position:"absolute"}},
     h("div",{className:"bar",style:{width:"45%"}}),h("div",{className:"bar",style:{width:"75%"}}),
     h("div",{className:"bx"},[40,70,50,90,60].map(function(a,k){return h("i",{key:k,style:{height:a+"%"}})})))));
 }
@@ -203,7 +205,7 @@ function App(){
    h("section",{id:"about"},h("div",{className:"w"},h(Hd,{t:"About"}),
     h("p",{className:"about"},"I’m a Computer Science graduate who likes turning rough ideas into interfaces that feel ",h("em",null,"fast, clear and alive"),", on every screen size."),
     h("div",{className:"st"},
-     h("div",null,h("b",null,"4"),h("span",null,"front-end projects built and deployed")),
+     h("div",null,h("b",null,"5"),h("span",null,"projects built and deployed")),
      h("div",null,h("b",null,"2+"),h("span",null,"WordPress sites designed and deployed")),
      h("div",null,h("b",null,"6 mo"),h("span",null,"WordPress internship on live projects"))))),
    h("section",{id:"work"},h("div",{className:"w"},h(Hd,{t:"Projects"}),h(Projects))),
@@ -221,7 +223,7 @@ ReactDOM.createRoot(document.getElementById("root")).render(h(App));
 /* cursor, magnetic buttons, hero spotlight */
 if(matchMedia("(hover:hover) and (pointer:fine)").matches){
  var b=document.createElement("div"),T=[],root=document.documentElement;b.className="cb";document.body.appendChild(b);
- for(var i=0;i<6;i++){var d=document.createElement("div"),z=12-i*1.6;d.className="ct1";d.style.cssText="width:"+z+"px;height:"+z+"px;margin:-"+z/2+"px 0 0 -"+z/2+"px";document.body.appendChild(d);T.push({e:d,x:-99,y:-99,k:.32-i*.045})}
+ for(var i=0;i<6;i++){var d=document.createElement("div"),z=8-i*1.1;d.className="ct1";d.style.cssText="width:"+z+"px;height:"+z+"px;margin:-"+z/2+"px 0 0 -"+z/2+"px";document.body.appendChild(d);T.push({e:d,x:-99,y:-99,k:.32-i*.045})}
  var x=-99,y=-99,bx=-99,by=-99,on=false;
  addEventListener("pointermove",function(e){x=e.clientX;y=e.clientY;if(!on){on=true;bx=x;by=y;T.forEach(function(t){t.x=x;t.y=y});root.classList.add("fc")}
   var c=e.target.closest&&e.target.closest("[data-cur]"),l=e.target.closest&&e.target.closest("a,button");
